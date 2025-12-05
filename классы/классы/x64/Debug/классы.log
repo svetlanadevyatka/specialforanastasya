@@ -1,0 +1,3 @@
+﻿  Car.cpp
+C:\Users\__ADMIN__\source\repos\классы\классы\Car.cpp(204,1): warning C4715: Car::add_trip: значение возвращается не при всех путях выполнения
+  классы.vcxproj -> C:\Users\__ADMIN__\source\repos\классы\x64\Debug\классы.exe
